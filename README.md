@@ -391,11 +391,11 @@ These are training and validation results, not final test-set or production perf
 
 ### Training Curves
 
-![Training and Validation Curves](assets/training-curves.png)
+![Training and Validation Curves](training-curves.png)
 
 ### Application Preview
 
-![JAPRI Application](assets/japri-app.jpg)
+![JAPRI Application](japri-app.jpg)
 
 The application prototype includes user profiles, employment categories, service discovery, and job recommendation features.
 
